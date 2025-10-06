@@ -13,9 +13,6 @@ const nextConfig = {
   // Optimize production builds
   swcMinify: true,
   
-  // Generate standalone output for better performance
-  output: 'standalone',
-  
   // Headers for SEO and security
   async headers() {
     return [
