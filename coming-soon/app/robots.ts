@@ -6,16 +6,20 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/admin/', '/_next/'],
-      },
-      {
-        userAgent: 'Googlebot',
-        allow: '/',
         disallow: ['/api/', '/admin/'],
       },
       {
+        userAgent: 'Googlebot',
+        allow: ['/'],
+        disallow: ['/api/', '/admin/'],
+      },
+      {
+        userAgent: 'Googlebot-Image',
+        allow: ['/'],
+      },
+      {
         userAgent: 'Bingbot',
-        allow: '/',
+        allow: ['/'],
         disallow: ['/api/', '/admin/'],
       },
     ],
